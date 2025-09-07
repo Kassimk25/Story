@@ -1,0 +1,43 @@
+* {
+    margin:0;
+    padding:0;
+    border:0;
+    
+    
+}
+
+body {
+    color:white;
+    background-color:black;
+}
+
+h1{
+    text-align: center;
+}
+
+div{
+    display:inline-block;
+    margin: 0 260px;
+}
+#words{
+    text-align:center;
+}
+
+#info{
+    text-align:center;
+}
+#div1 {
+    float: left;
+   
+}
+#div2 {
+   float:right;
+    
+}
+
+img {
+    display:block;
+    margin: 0 auto;
+    height:300px;
+    width:500px;
+}
